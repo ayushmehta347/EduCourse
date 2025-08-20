@@ -49,15 +49,15 @@ export default function Footer() {
           <div className="">
             <div>Connect with us</div>
             <div className="flex mt-5 space-x-5 text-gray-400 dark:text-gray-500">
-              <Link href="https://github.com/29aNKUR">
+              <Link href="https://github.com/ayushmehta347">
                 <span className="sr-only">Instagram</span>
                 <GitHub />
               </Link>
-              <Link href="https://www.linkedin.com/in/ankur-semle">
+              <Link href="https://linkedin.com/in/ayushkr347">
                 <span className="sr-only">Linkedin</span>
                 <Linkedin />
               </Link>
-              <Link href="https://twitter.com/SemleAnkur">
+              <Link href="https://twitter.com">
                 <span className="sr-only">Twitter</span>
                 <Twitter />
               </Link>
